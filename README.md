@@ -52,4 +52,4 @@ pnpm run dev
 | `src/custom-objects/` | Custom-object record actions + widget and the GraphQL queries used to read custom-object data.                      |
 | `src/utils/`          | Shared helpers (casing, timestamp formatting, react-query setup, connection check) plus tests.                      |
 
-See [AGENTS.md](./AGENTS.md) for full SDK usage notes and coding guidelines.
+See [AGENTS.md](./AGENTS.md) for the decisions and vendor quirks to know before changing the code.
